@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cwdaw0bals6id"]
+
+[ext_resource type="Script" uid="uid://c7rgh8r1wj674" path="res://scripts/camera.gd" id="1_5qguv"]
+
+[node name="Camera2D" type="Camera2D" unique_id=1880663378]
+script = ExtResource("1_5qguv")
